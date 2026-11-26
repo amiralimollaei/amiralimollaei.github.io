@@ -92,7 +92,7 @@ What it *does* get to do is suggest how the story might continue. Remember the s
 
 My favorite line in the whole experiment is `For days before`. As the ending of a story, it's terrible. For days before *what*? But as a way to send `Bring the map.`, it's a perfectly good place to stop. The reader who wants to know what happened to Amara or decipher the message is missing half a sentence, and is left with a cliffhanger! The reader with the key isn't missing a thing.
 
-That got me wondering: could I put the same map in a pancake recipe? I kept `Bring the map.` and the demo key from the lighthouse example, but gave the model this context:
+If you remember [Pixi, my chatbot with a thing for pancakes]({% post_url 2025-07-18-writing-an-ai-chatbot-in-python %}), you can probably guess which page of the cookbook I turned to next. Could I send `Bring the map.` as a pancake recipe? I kept the lighthouse example's demo key and changed just the context:
 
 ```python
 context = (
@@ -112,9 +112,10 @@ The `1.` is mine. Everything after it, starting with the space before `Take`, is
 2. Stir
 ```
 
-I fed those lines back into [the notebook's decryptor][project] with the same key and recipe context. Out came `Bring the map.`, period and all. If you're making breakfast, `2. Stir` leaves a few questions. If you're looking for the map, that's the whole recipe.
+I fed those lines back into [the notebook's decryptor][project] with the same key and recipe context. Out came `Bring the map.`, period and all. I'd owe Pixi the rest of the recipe: you can't make much of a pancake if the instructions stop at `2. Stir`. But if you're looking for the map, breakfast is ready.
 
 [project]: https://github.com/amiralimollaei/semantic-encrypting
 [codec]: https://github.com/amiralimollaei/semantic-encrypting/blob/108b923894e8c9fb9d0a7241674c5ee6962469df/src/semantic_encrypting/codec.py
 [envelope]: https://github.com/amiralimollaei/semantic-encrypting/blob/108b923894e8c9fb9d0a7241674c5ee6962469df/src/semantic_encrypting/encryption.py
 [arithmetic]: https://github.com/amiralimollaei/semantic-encrypting/blob/108b923894e8c9fb9d0a7241674c5ee6962469df/src/semantic_encrypting/arithmetic.py
+[video]: https://www.youtube.com/watch?v=qbsb9DpdZ6s
