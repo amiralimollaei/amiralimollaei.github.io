@@ -4,7 +4,7 @@ description: >-
   How a language model can compress a message and turn encrypted bytes back into readable text.
 author: amiralimollaei
 date: 2026-11-26 00:00:00 +0330
-published: false
+published: true
 categories: ["ai", "encryption"]
 tags: ["ai", "encryption", "python", "LLM"]
 pin: false
